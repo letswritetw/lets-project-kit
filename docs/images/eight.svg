@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 448" width="960" height="448" role="img" aria-label="八件事：verify 自己檢查、routine 定時打掃、context 缺什麼舉手、principles 寫下家規、review 記下常犯的錯、optimize 先量再變快、explain 畫地圖、bigger 問要不要做大">
+  <rect width="960" height="448" rx="24" fill="#FFF8EC"/>
+  <g>
+    <rect x="16" y="16" width="220" height="200" rx="18" fill="#DCEBFF"/>
+    <rect x="252" y="16" width="220" height="200" rx="18" fill="#D8F3D6"/>
+    <rect x="488" y="16" width="220" height="200" rx="18" fill="#FFE3B8"/>
+    <rect x="724" y="16" width="220" height="200" rx="18" fill="#F6DDF5"/>
+    <rect x="16" y="232" width="220" height="200" rx="18" fill="#FFDCD6"/>
+    <rect x="252" y="232" width="220" height="200" rx="18" fill="#FFF0A8"/>
+    <rect x="488" y="232" width="220" height="200" rx="18" fill="#CDEFF0"/>
+    <rect x="724" y="232" width="220" height="200" rx="18" fill="#E3E0FF"/>
+  </g>
+  <g font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji" font-size="72" text-anchor="middle">
+    <text x="126" y="106">🔍</text>
+    <text x="362" y="106">🧹</text>
+    <text x="598" y="106">🙋</text>
+    <text x="834" y="106">📜</text>
+    <text x="126" y="322">📝</text>
+    <text x="362" y="322">⏱️</text>
+    <text x="598" y="322">🗺️</text>
+    <text x="834" y="322">🚀</text>
+  </g>
+  <g font-family="Consolas, Menlo, monospace" font-size="24" font-weight="700" text-anchor="middle" fill="#2B2B2B">
+    <text x="126" y="156">verify</text>
+    <text x="362" y="156">routine</text>
+    <text x="598" y="156">context</text>
+    <text x="834" y="156">principles</text>
+    <text x="126" y="372">review</text>
+    <text x="362" y="372">optimize</text>
+    <text x="598" y="372">explain</text>
+    <text x="834" y="372">bigger</text>
+  </g>
+  <g font-family="Microsoft JhengHei, Noto Sans TC, sans-serif" font-size="20" text-anchor="middle" fill="#444444">
+    <text x="126" y="191">自己改、自己檢查</text>
+    <text x="362" y="191">定時來打掃</text>
+    <text x="598" y="191">缺什麼會舉手</text>
+    <text x="834" y="191">把家規寫下來</text>
+    <text x="126" y="407">常錯的記下來</text>
+    <text x="362" y="407">先量，再變快</text>
+    <text x="598" y="407">畫地圖給你看</text>
+    <text x="834" y="407">問你要不要做大</text>
+  </g>
+</svg>

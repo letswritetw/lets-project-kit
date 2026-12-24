@@ -1,0 +1,14 @@
+{
+  "name": "lets-project-kit",
+  "owner": {
+    "name": "Sean"
+  },
+  "description": "lets-project-kit：在任何專案裡幫 Claude Code 備好驗證、原則、審查規則與例行維護",
+  "plugins": [
+    {
+      "name": "lets-project-kit",
+      "source": "./",
+      "description": "專案工作底座——掃描專案後產出 verify skill、例行維護提示詞、原則文件、REVIEW.md，並協助盤點缺口、優化、說明系統、放大任務"
+    }
+  ]
+}

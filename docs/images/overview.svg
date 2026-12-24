@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="你的專案經過 lets-project-kit，變成一本給 Claude 看的說明書">
+  <rect width="960" height="300" rx="24" fill="#FFF8EC"/>
+  <g font-family="Microsoft JhengHei, Noto Sans TC, sans-serif" text-anchor="middle" fill="#2B2B2B">
+    <rect x="30" y="35" width="240" height="230" rx="20" fill="#DCEBFF"/>
+    <rect x="360" y="35" width="240" height="230" rx="20" fill="#FFE3B8"/>
+    <rect x="690" y="35" width="240" height="230" rx="20" fill="#D8F3D6"/>
+    <g font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji" font-size="90">
+      <text x="150" y="150">📁</text>
+      <text x="480" y="150">🧰</text>
+      <text x="810" y="150">📒</text>
+    </g>
+    <g font-size="28" font-weight="700">
+      <text x="150" y="205">你的專案</text>
+      <text x="480" y="205" font-size="25">lets-project-kit</text>
+      <text x="810" y="205">說明書</text>
+    </g>
+    <g font-size="20" fill="#555555">
+      <text x="150" y="240">一大堆程式</text>
+      <text x="480" y="240">看一看、問一問</text>
+      <text x="810" y="240">Claude 照著做</text>
+    </g>
+    <g font-size="60" font-weight="700" fill="#E8862E">
+      <text x="315" y="170">➜</text>
+      <text x="645" y="170">➜</text>
+    </g>
+  </g>
+</svg>

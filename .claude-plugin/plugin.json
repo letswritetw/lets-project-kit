@@ -1,0 +1,8 @@
+{
+  "name": "lets-project-kit",
+  "version": "1.0.0",
+  "description": "專案工作底座——掃描目前專案，依實際技術棧產出端對端驗證 skill、例行維護提示詞、原則文件、REVIEW.md，並協助盤點缺口、優化、說明系統、放大任務",
+  "author": {
+    "name": "Sean"
+  }
+}
